@@ -1,6 +1,6 @@
 Package: lavaan.printer
 Title: Helper Functions for Printing 'lavaan' Outputs
-Version: 0.1.0
+Version: 0.1.2
 Authors@R: 
     c(person(given = "Shu Fai",
              family = "Cheung",
@@ -17,16 +17,18 @@ Description: Helpers for customizing selected outputs from
   fitted object are supported.
 License: GPL (>= 3)
 Encoding: UTF-8
-RoxygenNote: 7.3.2
 Suggests: knitr, rmarkdown, testthat (>= 3.0.0)
 Imports: utils, methods, lavaan
 Depends: R (>= 4.0.0)
 Config/testthat/edition: 3
 URL: https://sfcheung.github.io/lavaan.printer/
+BugReports: https://github.com/sfcheung/lavaan.printer/issues
 VignetteBuilder: knitr
+Config/roxygen2/version: 8.0.0
 NeedsCompilation: no
-Packaged: 2024-09-12 00:11:33 UTC; shufa
-Author: Shu Fai Cheung [aut, cre] (<https://orcid.org/0000-0002-9871-9448>)
+Packaged: 2026-07-19 16:38:05 UTC; shufa
+Author: Shu Fai Cheung [aut, cre] (ORCID:
+    <https://orcid.org/0000-0002-9871-9448>)
 Maintainer: Shu Fai Cheung <shufai.cheung@gmail.com>
 Repository: CRAN
-Date/Publication: 2024-09-15 20:00:02 UTC
+Date/Publication: 2026-07-19 23:10:02 UTC
